@@ -1,5 +1,4 @@
 import pytest
-
 from pages.login_page import LoginPage
 from pages.personal_page import PersonalPage
 from pages.dashboard_page import DashboardPage

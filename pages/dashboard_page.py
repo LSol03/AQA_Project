@@ -10,4 +10,4 @@ class DashboardPage(BasePage):
 
     @allure.step("Click on 'My Info' link")
     def click_my_info_link(self):
-        self.wait.until(EC.element_to_be_clickable(self.MY_INFO_BUTTON)).click()
+        self.wait.until(EC.visibility_of_element_located(self.MY_INFO_BUTTON)).click()
