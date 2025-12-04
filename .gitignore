@@ -1,6 +1,6 @@
 .pytest_cache
 .idea
 .env
-report
+reports
 allure-results
 *.iml
